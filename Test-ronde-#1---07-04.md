@@ -30,3 +30,11 @@ _- Tekst kopieren_<br>
 _- Tekst plakken_<br>
 _- Tekst in bullet points zetten_<br>
 _- Tekst opmaken (grootte en bold)_<br>
+
+## Demo
+We hebben een demo laten zien waarin Eric dmv spraak een stuk tekst kan kopiëren. Dit werkte niet helemaal zoals gepland maar dit was misschien juist wel goed. Hierdoor kon je goed zijn hoe hij met de computer omgaan wanneer er iets fout gaat. Ik heb de volgende dingen geconstateerd die ik belangrijk vind:
+
+- Wanneer er per ongeluk een onbekend venster opent weet hij niet zo goed wat hij moet doen en hoe hij dit wegkrijgt. 
+- Hij heeft meerdere manieren van spreken, Eric heeft een computertaal en een gewone taal.
+- Wanneer iets niet goed werkt is hij wel bereid om dit meerdere keren te proberen tot het wel werkt
+- **Eric is zelf een interaction designer dus maak iets wat voor hem que gebruikersvriendelijkheid top werkt!**
