@@ -4,13 +4,13 @@ Afgelopen week heb ik veel aangepast. Ik ben namelijk van concept verandert. In 
 
 Voor de tweede testronde heb ik een prototype gemaakt met 3 pagina’s
 
-**Pagina 1**
+**Pagina 1**<br>
 Horizontale gitaar waar je doormiddel van hover (mouseover) een snaar kan bedienen.
 
-**Pagina 2**
+**Pagina 2**<br>
 Een verticale gitaar waar je doormiddel van hover (mouseover) snaren kan bedienen.
 
-**Pagina 3**
+**Pagina 3**<br>
 Een horizontale gitaar waar je doormiddel van buttons snaren kan bedienen.
 
 Ik heb Eric door alle drie de pagina’s heen laten klikken en heb gevraagd om hardop te denken en te zeggen wat hij ziet en denkt. Hier kwamen goeie reacties vanaf. De manier van bedienen kan nog een stuk beter maar hij vindt het concept wel leuk.
@@ -27,9 +27,9 @@ Wat neem ik mee naar volgende testronde en in mijn concept:
 - Focussen op akkoorden 
 Mede doormiddel van deze test ben ik tot een eind-concept gekomen. Voor volgende testronde wil ik hier verschillende variaties van maken en Eric laten beslissen welke voor hem het beste werkt.
 
-**Concept**
+**Concept**<br>
 Als uiteindelijk concept wil een digitale gitaar maken waarmee je akkoorden kan selecteren en “vast” kan zetten. Deze akkoorden zullen bruikbaar zijn door met de muis erover heen te bewegen. 
 De gebruiker kan zelf kiezen welke akkoorden hij selecteert en kan dit met 1 druk op de knop aanpassen. Dit zal hij dus kunnen variëren per lied wat hij wilt spelen/leren.
 
-SCREENSHOT
+<img src="https://github.com/sreen020/human-centered-design-2021/blob/master/assets/schets-wiki.jpg" width="800" />
 In het onderste vak zie je dus de mogelijke akkoorden. Deze kunnen geselecteerd worden en onder de gitaar vast gezet worden.
