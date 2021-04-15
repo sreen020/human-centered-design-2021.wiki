@@ -32,4 +32,5 @@ Als uiteindelijk concept wil een digitale gitaar maken waarmee je akkoorden kan 
 De gebruiker kan zelf kiezen welke akkoorden hij selecteert en kan dit met 1 druk op de knop aanpassen. Dit zal hij dus kunnen variëren per lied wat hij wilt spelen/leren.
 
 <img src="https://github.com/sreen020/human-centered-design-2021/blob/master/assets/schets-wiki.jpg" width="800" />
+<br>
 In het onderste vak zie je dus de mogelijke akkoorden. Deze kunnen geselecteerd worden en onder de gitaar vast gezet worden.
