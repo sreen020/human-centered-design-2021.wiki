@@ -1,7 +1,7 @@
 Na de test van vorige week had ik een redelijk goed idee van wat er nog moest gebeuren. Ik heb een aantal schetsen gemaakt en heb deze uitgewerkt in een prototype die Eric kan testen.
 
 **Schets concept**<br>
-<img src="https://github.com/sreen020/human-centered-design-2021/blob/master/assets/schets-wiki.jpg" width="800" />
+<img src="https://github.com/sreen020/human-centered-design-2021/blob/master/assets/img/screenshot-test-2.png" width="800" />
 
 Dit hebben we natuurlijk niet bij een schets gelaten. Ik heb met behulp van vanilla javascript, css en html de volgende webpagina gemaakt. 
 
