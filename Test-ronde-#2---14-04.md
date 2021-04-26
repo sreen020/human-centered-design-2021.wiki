@@ -1,5 +1,7 @@
 # Test 2
 
+<img src="https://github.com/sreen020/human-centered-design-2021/blob/master/assets/img/test-1.jpg" width="800" />
+
 Afgelopen week heb ik veel aangepast. Ik ben namelijk van concept verandert. In plaats van een kopie op commando plugin ben ik overgestapt naar een digitale accessable gitaar. Eric houdt van gitaarspelen maar het gaat nogal lastig met zijn handicap. 
 
 Voor de tweede testronde heb ik een prototype gemaakt met 3 pagina’s
